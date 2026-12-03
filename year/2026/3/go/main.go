@@ -110,8 +110,6 @@ var input []byte
 
 func main() {
 	forest := bytes.Split(input, []byte("\n"))
-
 	fmt.Println("Part 1:", Part1(forest))
-	fmt.Println("Parallel")
 	fmt.Println("Part 2:", Part2(forest))
 }
